@@ -25,6 +25,7 @@ installations, maintenance, removals and swaps — from the back office to techn
 `React 19` `TypeScript` `Node.js / Express` `SQLite / libSQL (Turso)` `Tailwind CSS` `TanStack Query` `Zod` `Vitest` `CI/CD on Render` `GitHub Actions`
 
 > The source code is private (company project). Screenshots use fictional data.
+> 👉 **[See the full project showcase →](https://github.com/felipemdacunha/service-order-platform)** (architecture, features and more screenshots)
 
 ## 🧰 Tech stack
 
